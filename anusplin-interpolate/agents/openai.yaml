@@ -1,0 +1,5 @@
+interface:
+  display_name: "ANUSPLIN Interpolation"
+  short_description: "Interpolate rasters or point tables with ANUSPLIN"
+  default_prompt: "Use $anusplin-interpolate to turn a raster or point table, DEM, boundary, and target resolution into interpolated GeoTIFFs."
+
